@@ -127,7 +127,7 @@ I'm currently building my technical foundation and working towards practical Clo
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NKDevops18&theme=tokyo-night&hide_border=true"/>
 </p>
 
 ---
